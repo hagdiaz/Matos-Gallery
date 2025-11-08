@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Visualizador Virtual de Arte",
+  "description": "Una aplicación para que los usuarios de Matos Gallery puedan visualizar cómo quedaría una obra de arte en su propio espacio, utilizando IA para generar vistas previas realistas.",
+  "requestFramePermissions": []
+}
